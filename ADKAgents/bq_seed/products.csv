@@ -1,0 +1,8 @@
+product_id,product_name,product_type,interest_rate,monthly_fee,access_type,min_balance,min_income,requires_premier,benefits,ideal_for
+P001,Flexible Saver Account,savings,4.1,0,instant_access,1,0,false,instant_access|goal_tracking|round_up_savings,emergency_fund|rate_seekers|no_fee
+P002,Fixed Rate Saver 12M,savings,4.85,0,fixed_term,5000,0,false,higher_yield|guaranteed_rate|maturity_bonus,rate_seekers|surplus_cash
+P003,Everyday Reward Current Account,current_account,0,0,instant_access,0,0,false,cashback|bill_management|card_controls,day_to_day_banking|fee_reduction
+P004,Premier Relationship Account,premier,0.5,20,instant_access,50000,100000,false,dedicated_manager|preferential_rates|travel_benefits,affluent|premier_upgrade
+P005,Cashflow Buffer Overdraft,overdraft,0,5,instant_access,0,30000,false,buffer_limit|low_arranged_rate|salary_alignment,cashflow_support|short_term_cover
+P006,Travel Rewards Credit Card,credit_card,0,0,instant_access,0,45000,false,air_miles|travel_insurance|no_fx_markup,travel_spend|rewards
+P007,Home Goal Saver,savings,3.75,0,limited_access,1000,25000,false,goal_buckets|bonus_interest|monthly_topups,planned_savings|home_buyers

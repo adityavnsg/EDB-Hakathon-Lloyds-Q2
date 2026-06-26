@@ -1,0 +1,50 @@
+{"transaction_id":"T001","customer_id":"C001","account_id":"A001","transaction_date":"2026-04-28","description":"Monthly salary","category":"salary","amount":6000,"direction":"credit"}
+{"transaction_id":"T002","customer_id":"C001","account_id":"A001","transaction_date":"2026-04-29","description":"Rent payment","category":"housing","amount":-1650,"direction":"debit"}
+{"transaction_id":"T003","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-02","description":"Supermarket","category":"groceries","amount":-320,"direction":"debit"}
+{"transaction_id":"T004","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-06","description":"Gym membership","category":"health","amount":-55,"direction":"debit"}
+{"transaction_id":"T005","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-08","description":"Transfer to saver","category":"savings_transfer","amount":-700,"direction":"debit"}
+{"transaction_id":"T006","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-21","description":"Restaurant","category":"dining","amount":-145,"direction":"debit"}
+{"transaction_id":"T007","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-28","description":"Monthly salary","category":"salary","amount":6000,"direction":"credit"}
+{"transaction_id":"T008","customer_id":"C001","account_id":"A001","transaction_date":"2026-05-29","description":"Rent payment","category":"housing","amount":-1650,"direction":"debit"}
+{"transaction_id":"T009","customer_id":"C001","account_id":"A001","transaction_date":"2026-06-02","description":"Supermarket","category":"groceries","amount":-335,"direction":"debit"}
+{"transaction_id":"T010","customer_id":"C001","account_id":"A001","transaction_date":"2026-06-07","description":"Transfer to saver","category":"savings_transfer","amount":-750,"direction":"debit"}
+{"transaction_id":"T011","customer_id":"C001","account_id":"A001","transaction_date":"2026-06-12","description":"Train tickets","category":"travel","amount":-180,"direction":"debit"}
+{"transaction_id":"T012","customer_id":"C001","account_id":"A001","transaction_date":"2026-06-24","description":"Monthly salary","category":"salary","amount":6000,"direction":"credit"}
+{"transaction_id":"T013","customer_id":"C002","account_id":"A003","transaction_date":"2026-04-26","description":"Monthly salary","category":"salary","amount":8900,"direction":"credit"}
+{"transaction_id":"T014","customer_id":"C002","account_id":"A003","transaction_date":"2026-04-27","description":"Mortgage payment","category":"housing","amount":-2200,"direction":"debit"}
+{"transaction_id":"T015","customer_id":"C002","account_id":"A003","transaction_date":"2026-05-03","description":"School fees","category":"family","amount":-900,"direction":"debit"}
+{"transaction_id":"T016","customer_id":"C002","account_id":"A003","transaction_date":"2026-05-05","description":"Transfer to saver","category":"savings_transfer","amount":-1800,"direction":"debit"}
+{"transaction_id":"T017","customer_id":"C002","account_id":"A003","transaction_date":"2026-05-17","description":"Petrol","category":"transport","amount":-260,"direction":"debit"}
+{"transaction_id":"T018","customer_id":"C002","account_id":"A003","transaction_date":"2026-05-26","description":"Monthly salary","category":"salary","amount":8900,"direction":"credit"}
+{"transaction_id":"T019","customer_id":"C002","account_id":"A003","transaction_date":"2026-05-27","description":"Mortgage payment","category":"housing","amount":-2200,"direction":"debit"}
+{"transaction_id":"T020","customer_id":"C002","account_id":"A003","transaction_date":"2026-06-05","description":"Family holiday","category":"travel","amount":-2400,"direction":"debit"}
+{"transaction_id":"T021","customer_id":"C002","account_id":"A003","transaction_date":"2026-06-06","description":"Transfer to saver","category":"savings_transfer","amount":-1600,"direction":"debit"}
+{"transaction_id":"T022","customer_id":"C002","account_id":"A003","transaction_date":"2026-06-24","description":"Monthly salary","category":"salary","amount":8900,"direction":"credit"}
+{"transaction_id":"T023","customer_id":"C003","account_id":"A006","transaction_date":"2026-04-29","description":"Monthly salary","category":"salary","amount":4100,"direction":"credit"}
+{"transaction_id":"T024","customer_id":"C003","account_id":"A006","transaction_date":"2026-04-30","description":"Rent payment","category":"housing","amount":-1300,"direction":"debit"}
+{"transaction_id":"T025","customer_id":"C003","account_id":"A006","transaction_date":"2026-05-02","description":"Coffee shops","category":"dining","amount":-110,"direction":"debit"}
+{"transaction_id":"T026","customer_id":"C003","account_id":"A006","transaction_date":"2026-05-04","description":"Streaming subscription","category":"entertainment","amount":-45,"direction":"debit"}
+{"transaction_id":"T027","customer_id":"C003","account_id":"A006","transaction_date":"2026-05-10","description":"Transfer to saver","category":"savings_transfer","amount":-250,"direction":"debit"}
+{"transaction_id":"T028","customer_id":"C003","account_id":"A006","transaction_date":"2026-05-29","description":"Monthly salary","category":"salary","amount":4100,"direction":"credit"}
+{"transaction_id":"T029","customer_id":"C003","account_id":"A006","transaction_date":"2026-06-03","description":"Flight booking","category":"travel","amount":-680,"direction":"debit"}
+{"transaction_id":"T030","customer_id":"C003","account_id":"A006","transaction_date":"2026-06-07","description":"Transfer to saver","category":"savings_transfer","amount":-200,"direction":"debit"}
+{"transaction_id":"T031","customer_id":"C003","account_id":"A006","transaction_date":"2026-06-24","description":"Monthly salary","category":"salary","amount":4100,"direction":"credit"}
+{"transaction_id":"T032","customer_id":"C004","account_id":"A008","transaction_date":"2026-04-28","description":"Monthly salary","category":"salary","amount":6700,"direction":"credit"}
+{"transaction_id":"T033","customer_id":"C004","account_id":"A008","transaction_date":"2026-04-29","description":"Mortgage payment","category":"housing","amount":-1850,"direction":"debit"}
+{"transaction_id":"T034","customer_id":"C004","account_id":"A008","transaction_date":"2026-05-03","description":"Supermarket","category":"groceries","amount":-540,"direction":"debit"}
+{"transaction_id":"T035","customer_id":"C004","account_id":"A008","transaction_date":"2026-05-06","description":"Childcare","category":"family","amount":-720,"direction":"debit"}
+{"transaction_id":"T036","customer_id":"C004","account_id":"A008","transaction_date":"2026-05-09","description":"Transfer to saver","category":"savings_transfer","amount":-600,"direction":"debit"}
+{"transaction_id":"T037","customer_id":"C004","account_id":"A008","transaction_date":"2026-05-28","description":"Monthly salary","category":"salary","amount":6700,"direction":"credit"}
+{"transaction_id":"T038","customer_id":"C004","account_id":"A008","transaction_date":"2026-05-29","description":"Mortgage payment","category":"housing","amount":-1850,"direction":"debit"}
+{"transaction_id":"T039","customer_id":"C004","account_id":"A008","transaction_date":"2026-06-04","description":"Home insurance","category":"insurance","amount":-220,"direction":"debit"}
+{"transaction_id":"T040","customer_id":"C004","account_id":"A008","transaction_date":"2026-06-08","description":"Transfer to saver","category":"savings_transfer","amount":-650,"direction":"debit"}
+{"transaction_id":"T041","customer_id":"C004","account_id":"A008","transaction_date":"2026-06-24","description":"Monthly salary","category":"salary","amount":6700,"direction":"credit"}
+{"transaction_id":"T042","customer_id":"C005","account_id":"A010","transaction_date":"2026-04-26","description":"Consulting income","category":"salary","amount":12000,"direction":"credit"}
+{"transaction_id":"T043","customer_id":"C005","account_id":"A010","transaction_date":"2026-04-27","description":"Private rent","category":"housing","amount":-2600,"direction":"debit"}
+{"transaction_id":"T044","customer_id":"C005","account_id":"A010","transaction_date":"2026-05-02","description":"Investment transfer","category":"investing","amount":-3000,"direction":"debit"}
+{"transaction_id":"T045","customer_id":"C005","account_id":"A010","transaction_date":"2026-05-04","description":"Transfer to saver","category":"savings_transfer","amount":-2500,"direction":"debit"}
+{"transaction_id":"T046","customer_id":"C005","account_id":"A010","transaction_date":"2026-05-18","description":"Business class flight","category":"travel","amount":-2100,"direction":"debit"}
+{"transaction_id":"T047","customer_id":"C005","account_id":"A010","transaction_date":"2026-05-26","description":"Consulting income","category":"salary","amount":12000,"direction":"credit"}
+{"transaction_id":"T048","customer_id":"C005","account_id":"A010","transaction_date":"2026-06-02","description":"Hotel stay","category":"travel","amount":-1350,"direction":"debit"}
+{"transaction_id":"T049","customer_id":"C005","account_id":"A010","transaction_date":"2026-06-05","description":"Transfer to saver","category":"savings_transfer","amount":-3000,"direction":"debit"}
+{"transaction_id":"T050","customer_id":"C005","account_id":"A010","transaction_date":"2026-06-24","description":"Consulting income","category":"salary","amount":12000,"direction":"credit"}

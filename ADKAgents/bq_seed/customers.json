@@ -1,0 +1,5 @@
+{"customer_id":"C001","customer_name":"Sarah Patel","age":32,"city":"Leeds","occupation":"Marketing Manager","annual_income":72000,"risk_appetite":"conservative","relationship_tenure_years":4,"segment":"mass_affluent"}
+{"customer_id":"C002","customer_name":"James Walker","age":45,"city":"Manchester","occupation":"Operations Director","annual_income":115000,"risk_appetite":"balanced","relationship_tenure_years":9,"segment":"affluent"}
+{"customer_id":"C003","customer_name":"Olivia Chen","age":28,"city":"Bristol","occupation":"Software Engineer","annual_income":54000,"risk_appetite":"growth","relationship_tenure_years":2,"segment":"emerging_affluent"}
+{"customer_id":"C004","customer_name":"Daniel Smith","age":38,"city":"Birmingham","occupation":"Project Manager","annual_income":88000,"risk_appetite":"conservative","relationship_tenure_years":6,"segment":"family"}
+{"customer_id":"C005","customer_name":"Priya Nair","age":51,"city":"London","occupation":"Consultant","annual_income":145000,"risk_appetite":"balanced","relationship_tenure_years":11,"segment":"premier"}

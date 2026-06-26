@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cortex Customer Support UI</title>
+    <style>
+      :root {
+        --bg-1: #f3eee6;
+        --bg-2: #e8ded0;
+        --panel: #fffaf3;
+        --panel-strong: #ffffff;
+        --ink-1: #1f1a14;
+        --ink-2: #5a5044;
+        --accent: #0e7c66;
+        --accent-2: #05634f;
+        --line: #d8cbb8;
+        --user: #f8f2e7;
+        --agent: #ffffff;
+        --error: #b42318;
+        --shadow: 0 12px 30px rgba(48, 37, 23, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink-1);
+        font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at 10% 15%, rgba(14, 124, 102, 0.14), transparent 35%),
+          radial-gradient(circle at 90% 10%, rgba(180, 120, 40, 0.14), transparent 32%),
+          linear-gradient(130deg, var(--bg-1), var(--bg-2));
+        display: grid;
+        place-items: center;
+        padding: 16px;
+      }
+
+      .shell {
+        width: min(980px, 100%);
+        height: min(92vh, 860px);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: linear-gradient(160deg, rgba(255, 250, 243, 0.9), rgba(255, 255, 255, 0.96));
+        box-shadow: var(--shadow);
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        overflow: hidden;
+      }
+
+      .topbar {
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.68);
+        backdrop-filter: blur(6px);
+      }
+
+      .brand {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .brand h1 {
+        margin: 0;
+        font-family: "Merriweather", Georgia, serif;
+        font-weight: 700;
+        font-size: clamp(1.05rem, 2vw, 1.3rem);
+      }
+
+      .brand p {
+        margin: 0;
+        color: var(--ink-2);
+        font-size: 0.9rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .pill {
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 0.78rem;
+        border: 1px solid var(--line);
+        background: var(--panel-strong);
+      }
+
+      .status.ok {
+        color: var(--accent-2);
+        border-color: rgba(5, 99, 79, 0.35);
+      }
+
+      .status.bad {
+        color: var(--error);
+        border-color: rgba(180, 35, 24, 0.35);
+      }
+
+      .chat {
+        overflow-y: auto;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .msg {
+        max-width: min(88%, 760px);
+        border-radius: 16px;
+        border: 1px solid var(--line);
+        padding: 11px 13px;
+        line-height: 1.45;
+        animation: rise 170ms ease;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+
+      .msg.user {
+        align-self: flex-end;
+        background: var(--user);
+      }
+
+      .msg.agent {
+        align-self: flex-start;
+        background: var(--agent);
+      }
+
+      .msg.system {
+        align-self: center;
+        background: #fff4f3;
+        color: #5b211f;
+      }
+
+      .composer {
+        border-top: 1px solid var(--line);
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.84);
+      }
+
+      .composer-wrap {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+      }
+
+      textarea {
+        resize: none;
+        min-height: 54px;
+        max-height: 180px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        padding: 12px;
+        font: inherit;
+        color: var(--ink-1);
+        background: var(--panel);
+      }
+
+      button {
+        border: 0;
+        border-radius: 12px;
+        padding: 0 18px;
+        min-width: 120px;
+        font-weight: 600;
+        cursor: pointer;
+        color: white;
+        background: linear-gradient(160deg, var(--accent), var(--accent-2));
+      }
+
+      button:disabled {
+        opacity: 0.65;
+        cursor: not-allowed;
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 680px) {
+        .shell {
+          height: 96vh;
+          border-radius: 16px;
+        }
+
+        .msg {
+          max-width: 95%;
+        }
+
+        .composer-wrap {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <section class="brand">
+          <h1>Cortex Customer Support</h1>
+          <p>Custom UI over ADK backend</p>
+        </section>
+        <section class="meta">
+          <span id="appPill" class="pill">app: loading...</span>
+          <span id="sessionPill" class="pill">session: -</span>
+          <span id="healthPill" class="pill status">health: checking...</span>
+        </section>
+      </header>
+
+      <section id="chat" class="chat"></section>
+
+      <footer class="composer">
+        <form id="chatForm" class="composer-wrap">
+          <textarea id="prompt" placeholder="Ask about accounts, transactions, products, or customer insights..." required></textarea>
+          <button id="sendBtn" type="submit">Send</button>
+        </form>
+      </footer>
+    </main>
+
+    <script>
+      const state = {
+        appName: "cortex_customersupport",
+        userId: "ui-user",
+        sessionId: null,
+        busy: false,
+      };
+
+      const chat = document.getElementById("chat");
+      const form = document.getElementById("chatForm");
+      const promptEl = document.getElementById("prompt");
+      const sendBtn = document.getElementById("sendBtn");
+      const appPill = document.getElementById("appPill");
+      const sessionPill = document.getElementById("sessionPill");
+      const healthPill = document.getElementById("healthPill");
+
+      function addMessage(role, text) {
+        const div = document.createElement("div");
+        div.className = `msg ${role}`;
+        div.textContent = text;
+        chat.appendChild(div);
+        chat.scrollTop = chat.scrollHeight;
+      }
+
+      function setBusy(flag) {
+        state.busy = flag;
+        sendBtn.disabled = flag;
+        sendBtn.textContent = flag ? "Thinking..." : "Send";
+      }
+
+      async function fetchHealth() {
+        try {
+          const res = await fetch("/health");
+          const data = await res.json();
+          const ok = data.status === "ok";
+          healthPill.textContent = `health: ${ok ? "ok" : "degraded"}`;
+          healthPill.classList.add(ok ? "ok" : "bad");
+        } catch (err) {
+          healthPill.textContent = "health: offline";
+          healthPill.classList.add("bad");
+        }
+      }
+
+      function getOrCreateUserId() {
+        const key = "cortex_ui_user_id";
+        let id = localStorage.getItem(key);
+        if (!id) {
+          id = `ui-user-${Math.random().toString(36).slice(2, 10)}`;
+          localStorage.setItem(key, id);
+        }
+        return id;
+      }
+
+      async function initSession() {
+        state.userId = getOrCreateUserId();
+        const res = await fetch("/ui/session", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ userId: state.userId }),
+        });
+        if (!res.ok) {
+          throw new Error(`Failed to create session (${res.status})`);
+        }
+        const data = await res.json();
+        state.appName = data.appName;
+        state.userId = data.userId;
+        state.sessionId = data.sessionId;
+        appPill.textContent = `app: ${state.appName}`;
+        sessionPill.textContent = `session: ${state.sessionId}`;
+      }
+
+      function normalizeEvents(payload) {
+        if (Array.isArray(payload)) {
+          return payload;
+        }
+        if (Array.isArray(payload?.events)) {
+          return payload.events;
+        }
+        if (Array.isArray(payload?.value)) {
+          return payload.value;
+        }
+        if (Array.isArray(payload?.data)) {
+          return payload.data;
+        }
+        return [];
+      }
+
+      function extractModelText(payload) {
+        const events = normalizeEvents(payload);
+        const modelEvents = events.filter((e) => e?.content?.role === "model");
+        for (let i = modelEvents.length - 1; i >= 0; i--) {
+          const parts = modelEvents[i].content.parts || [];
+          const textPart = parts.find((p) => typeof p.text === "string" && p.text.trim());
+          if (textPart) {
+            return textPart.text.trim();
+          }
+        }
+
+        // Fallback: if only tool responses are present, surface the latest result payload.
+        const userEvents = events.filter((e) => e?.content?.role === "user");
+        for (let i = userEvents.length - 1; i >= 0; i--) {
+          const parts = userEvents[i].content.parts || [];
+          const fnResponse = parts.find((p) => p?.functionResponse?.response?.result);
+          if (fnResponse?.functionResponse?.response?.result) {
+            return String(fnResponse.functionResponse.response.result);
+          }
+        }
+
+        return "No model text returned.";
+      }
+
+      async function sendMessage(text) {
+        const res = await fetch("/ui/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            appName: state.appName,
+            userId: state.userId,
+            sessionId: state.sessionId,
+            text,
+          }),
+        });
+        if (!res.ok) {
+          const err = await res.text();
+          throw new Error(err || `Request failed (${res.status})`);
+        }
+        return res.json();
+      }
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const text = promptEl.value.trim();
+        if (!text || state.busy) {
+          return;
+        }
+
+        addMessage("user", text);
+        promptEl.value = "";
+        setBusy(true);
+
+        try {
+          const data = await sendMessage(text);
+          addMessage("agent", extractModelText(data));
+        } catch (err) {
+          addMessage("system", `Error: ${err.message}`);
+        } finally {
+          setBusy(false);
+          promptEl.focus();
+        }
+      });
+
+      (async function boot() {
+        await fetchHealth();
+        addMessage("agent", "Welcome. Ask me about a customer by name, for example: 'For James Walker, what account is best for me?' ");
+        try {
+          await initSession();
+        } catch (err) {
+          addMessage("system", `Init error: ${err.message}`);
+          setBusy(true);
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+customer_id,customer_name,age,city,occupation,annual_income,risk_appetite,relationship_tenure_years,segment
+C001,Sarah Patel,32,Leeds,Marketing Manager,72000,conservative,4,mass_affluent
+C002,James Walker,45,Manchester,Operations Director,115000,balanced,9,affluent
+C003,Olivia Chen,28,Bristol,Software Engineer,54000,growth,2,emerging_affluent
+C004,Daniel Smith,38,Birmingham,Project Manager,88000,conservative,6,family
+C005,Priya Nair,51,London,Consultant,145000,balanced,11,premier

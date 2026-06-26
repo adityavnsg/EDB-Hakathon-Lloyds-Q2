@@ -1,0 +1,12 @@
+{ "account_id":"A001","customer_id":"C001","account_type":"current_account","balance":3650,"monthly_fee":0,"interest_rate":0,"status":"active","opened_date":"2022-03-14"}
+{"account_id":"A002","customer_id":"C001","account_type":"savings_account","balance":12850,"monthly_fee":0,"interest_rate":1.2,"status":"active","opened_date":"2023-05-20"}
+{"account_id":"A003","customer_id":"C002","account_type":"current_account","balance":6420,"monthly_fee":0,"interest_rate":0,"status":"active","opened_date":"2018-09-12"}
+{"account_id":"A004","customer_id":"C002","account_type":"savings_account","balance":48200,"monthly_fee":0,"interest_rate":1.5,"status":"active","opened_date":"2019-01-08"}
+{"account_id":"A005","customer_id":"C002","account_type":"offset_account","balance":15600,"monthly_fee":0,"interest_rate":0.5,"status":"active","opened_date":"2021-06-18"}
+{"account_id":"A006","customer_id":"C003","account_type":"current_account","balance":1850,"monthly_fee":0,"interest_rate":0,"status":"active","opened_date":"2024-02-03"}
+{"account_id":"A007","customer_id":"C003","account_type":"savings_account","balance":2400,"monthly_fee":0,"interest_rate":0.8,"status":"active","opened_date":"2024-06-10"}
+{"account_id":"A008","customer_id":"C004","account_type":"current_account","balance":4380,"monthly_fee":0,"interest_rate":0,"status":"active","opened_date":"2020-08-25"}
+{"account_id":"A009","customer_id":"C004","account_type":"savings_account","balance":9100,"monthly_fee":0,"interest_rate":1.1,"status":"active","opened_date":"2021-02-15"}
+{"account_id":"A010","customer_id":"C005","account_type":"current_account","balance":12400,"monthly_fee":15,"interest_rate":0,"status":"active","opened_date":"2016-04-11"}
+{"account_id":"A011","customer_id":"C005","account_type":"savings_account","balance":95400,"monthly_fee":0,"interest_rate":2.0,"status":"active","opened_date":"2016-07-09"}
+{"account_id":"A012","customer_id":"C005","account_type":"offset_account","balance":41800,"monthly_fee":0,"interest_rate":0.7,"status":"active","opened_date":"2018-03-30"}

@@ -1,0 +1,51 @@
+transaction_id,customer_id,account_id,transaction_date,description,category,amount,direction
+T001,C001,A001,2026-04-28,Monthly salary,salary,6000,credit
+T002,C001,A001,2026-04-29,Rent payment,housing,-1650,debit
+T003,C001,A001,2026-05-02,Supermarket,groceries,-320,debit
+T004,C001,A001,2026-05-06,Gym membership,health,-55,debit
+T005,C001,A001,2026-05-08,Transfer to saver,savings_transfer,-700,debit
+T006,C001,A001,2026-05-21,Restaurant,dining,-145,debit
+T007,C001,A001,2026-05-28,Monthly salary,salary,6000,credit
+T008,C001,A001,2026-05-29,Rent payment,housing,-1650,debit
+T009,C001,A001,2026-06-02,Supermarket,groceries,-335,debit
+T010,C001,A001,2026-06-07,Transfer to saver,savings_transfer,-750,debit
+T011,C001,A001,2026-06-12,Train tickets,travel,-180,debit
+T012,C001,A001,2026-06-24,Monthly salary,salary,6000,credit
+T013,C002,A003,2026-04-26,Monthly salary,salary,8900,credit
+T014,C002,A003,2026-04-27,Mortgage payment,housing,-2200,debit
+T015,C002,A003,2026-05-03,School fees,family,-900,debit
+T016,C002,A003,2026-05-05,Transfer to saver,savings_transfer,-1800,debit
+T017,C002,A003,2026-05-17,Petrol,transport,-260,debit
+T018,C002,A003,2026-05-26,Monthly salary,salary,8900,credit
+T019,C002,A003,2026-05-27,Mortgage payment,housing,-2200,debit
+T020,C002,A003,2026-06-05,Family holiday,travel,-2400,debit
+T021,C002,A003,2026-06-06,Transfer to saver,savings_transfer,-1600,debit
+T022,C002,A003,2026-06-24,Monthly salary,salary,8900,credit
+T023,C003,A006,2026-04-29,Monthly salary,salary,4100,credit
+T024,C003,A006,2026-04-30,Rent payment,housing,-1300,debit
+T025,C003,A006,2026-05-02,Coffee shops,dining,-110,debit
+T026,C003,A006,2026-05-04,Streaming subscription,entertainment,-45,debit
+T027,C003,A006,2026-05-10,Transfer to saver,savings_transfer,-250,debit
+T028,C003,A006,2026-05-29,Monthly salary,salary,4100,credit
+T029,C003,A006,2026-06-03,Flight booking,travel,-680,debit
+T030,C003,A006,2026-06-07,Transfer to saver,savings_transfer,-200,debit
+T031,C003,A006,2026-06-24,Monthly salary,salary,4100,credit
+T032,C004,A008,2026-04-28,Monthly salary,salary,6700,credit
+T033,C004,A008,2026-04-29,Mortgage payment,housing,-1850,debit
+T034,C004,A008,2026-05-03,Supermarket,groceries,-540,debit
+T035,C004,A008,2026-05-06,Childcare,family,-720,debit
+T036,C004,A008,2026-05-09,Transfer to saver,savings_transfer,-600,debit
+T037,C004,A008,2026-05-28,Monthly salary,salary,6700,credit
+T038,C004,A008,2026-05-29,Mortgage payment,housing,-1850,debit
+T039,C004,A008,2026-06-04,Home insurance,insurance,-220,debit
+T040,C004,A008,2026-06-08,Transfer to saver,savings_transfer,-650,debit
+T041,C004,A008,2026-06-24,Monthly salary,salary,6700,credit
+T042,C005,A010,2026-04-26,Consulting income,salary,12000,credit
+T043,C005,A010,2026-04-27,Private rent,housing,-2600,debit
+T044,C005,A010,2026-05-02,Investment transfer,investing,-3000,debit
+T045,C005,A010,2026-05-04,Transfer to saver,savings_transfer,-2500,debit
+T046,C005,A010,2026-05-18,Business class flight,travel,-2100,debit
+T047,C005,A010,2026-05-26,Consulting income,salary,12000,credit
+T048,C005,A010,2026-06-02,Hotel stay,travel,-1350,debit
+T049,C005,A010,2026-06-05,Transfer to saver,savings_transfer,-3000,debit
+T050,C005,A010,2026-06-24,Consulting income,salary,12000,credit

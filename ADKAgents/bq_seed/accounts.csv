@@ -1,0 +1,13 @@
+account_id,customer_id,account_type,balance,monthly_fee,interest_rate,status,opened_date
+A001,C001,current_account,3650,0,0,active,2022-03-14
+A002,C001,savings_account,12850,0,1.2,active,2023-05-20
+A003,C002,current_account,6420,0,0,active,2018-09-12
+A004,C002,savings_account,48200,0,1.5,active,2019-01-08
+A005,C002,offset_account,15600,0,0.5,active,2021-06-18
+A006,C003,current_account,1850,0,0,active,2024-02-03
+A007,C003,savings_account,2400,0,0.8,active,2024-06-10
+A008,C004,current_account,4380,0,0,active,2020-08-25
+A009,C004,savings_account,9100,0,1.1,active,2021-02-15
+A010,C005,current_account,12400,15,0,active,2016-04-11
+A011,C005,savings_account,95400,0,2.0,active,2016-07-09
+A012,C005,offset_account,41800,0,0.7,active,2018-03-30

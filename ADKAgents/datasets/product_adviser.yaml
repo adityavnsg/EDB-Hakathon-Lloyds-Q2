@@ -1,0 +1,39 @@
+dataset: ${PRODUCT_ADVISER_DATASET}
+
+tables:
+  - name: product_catalog
+    schema:
+      - {name: product_id, type: STRING, mode: REQUIRED}
+      - {name: product_name, type: STRING, mode: REQUIRED}
+      - {name: product_type, type: STRING, mode: REQUIRED}
+      - {name: risk_level, type: STRING, mode: REQUIRED}
+      - {name: min_age, type: INTEGER, mode: REQUIRED}
+      - {name: max_age, type: INTEGER, mode: REQUIRED}
+      - {name: minimum_deposit, type: FLOAT, mode: REQUIRED}
+      - {name: monthly_fee, type: FLOAT, mode: REQUIRED}
+      - {name: apr, type: FLOAT}
+      - {name: available_to_new_customers, type: BOOLEAN, mode: REQUIRED}
+      - {name: launch_date, type: DATE, mode: REQUIRED}
+    seed_file: bq_seed/product_catalog.json
+
+  - name: advisory_rules
+    schema:
+      - {name: rule_id, type: STRING, mode: REQUIRED}
+      - {name: product_id, type: STRING, mode: REQUIRED}
+      - {name: condition_name, type: STRING, mode: REQUIRED}
+      - {name: operator, type: STRING, mode: REQUIRED}
+      - {name: threshold_value, type: FLOAT}
+      - {name: threshold_text, type: STRING}
+      - {name: recommendation_score, type: FLOAT, mode: REQUIRED}
+      - {name: rationale, type: STRING, mode: REQUIRED}
+    seed_file: bq_seed/advisory_rules.json
+
+  - name: pricing_history
+    schema:
+      - {name: product_id, type: STRING, mode: REQUIRED}
+      - {name: effective_from, type: DATE, mode: REQUIRED}
+      - {name: apr, type: FLOAT}
+      - {name: monthly_fee, type: FLOAT, mode: REQUIRED}
+      - {name: intro_bonus, type: FLOAT}
+      - {name: notes, type: STRING}
+    seed_file: bq_seed/pricing_history.json
